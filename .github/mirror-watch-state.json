@@ -29,7 +29,7 @@
     "y1-community/updater-ce-neo": "cbfa8c3d37c013475cf11c8cb8b013088dba330aaf2c53b290431544333a5eba"
   },
   "sources": {
-    "classyplayer/classy": "913c62bacd258da828753754d8959e9466c61db8a4367096c83044945c8fde30",
+    "classyplayer/classy": "4828dae7d849da9ed0455e7e09624fd4a3b925f5beaef06bec4ec55afd0cd4bc",
     "fabianzettl/inniclassic": "18003f3124f6f39bd2ae050d885c7361abf61ea0ef2a30edf6334927cb08f1f5",
     "ismileblue/y1_launcher": "588b6bd35071ea3b3633be53385b8370da1f1a6c000adfa5431b7e8ad44436f7",
     "jarvissax/rondo": "6328ac65b015623595fa666ce8e836114117a8b796637ce56d95751ba2e5e159",
@@ -38,7 +38,7 @@
     "norocoral/nugget-y1": "401f353dcb29741362cd3e0e99b24198035460651e014f8298773b59008b4fcc",
     "rockbox-y1/rockbox": "9785d7f130dc7b99a0f24420685cb77c1e4edb79928fe2993c38738dd1adf7bf",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
-    "schulzcode/y2linux": "1a523d920c317fee992c552d3f072a39a38520bd3fa53495f0d694e3e294174a",
+    "schulzcode/y2linux": "377c3eac579f9f9dd2b1078c648492eef9d5a302ce7d6373cbf6e38bbae14cc9",
     "schulzcode/y2player": "4dd8d2c5e7e7ffcd1132ec4cd5bb2a2b2e54fc9eb7a57c219c73a811d96ead97",
     "spycemagic/y2-rockbox": "df59883b877adc749809052f37a24cfd0a0434f8a3c679884d32d8ba87aa7a49",
     "thesolarproject/solar": "bdc3058abede537293289d3bcbae95b588999175d141c78b2e576ff813853d23",
