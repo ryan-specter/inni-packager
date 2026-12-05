@@ -1,5 +1,5 @@
 {
-  "manifest": "a49d2d73a6e9be3d2494757843adf0f6d3d1004d9c2c0145806318d6debfa6fd",
+  "manifest": "010e494078d17476d5cec205acc1ef547e6b87cf530134912809a78656ca21e1",
   "products": {
     "classyplayer/classy": "ad5a605747f5a3dd05a2a52262da0288e28be7f5c7062638a5500a52e43d1b0c",
     "fabianzettl/inniclassic": "616913dd81991696ec3f62580140bba034b5c21e1a3da25181a650b800d652d7",
@@ -7,8 +7,8 @@
     "jarvissax/rondo": "d118a5db72cd1a2613293f9c3c91bc5fb649f9782cffa29bce3ad3e241f34e50",
     "leska1337/better-y": "53ebb4ccb136ae57bc806ad7cd45df45d253f6505a6652d8be23746ea30f1584",
     "noahdomingues/lithium": "fc7bcf06d66d8741f4ba6345ce1b98f52324c1d52e85458899ba99797757387d",
-    "norocoral/nugget-y1": "c7d21407e781aeefae4a3eec21009ffe4df5b9daf3f6e8b1a5f35f39e3a075a4",
-    "rockbox-y1/rockbox": "1b38bd248354ef272c77e50cc7a2cf749cb73227109ac36c3469d089765f1604",
+    "norocoral/nugget-y1": "174a3a60acde5a6a101cb001767549eff219689ca80d5a1a39af7a7c10b31835",
+    "rockbox-y1/rockbox": "a032a2a1e4844b85d577543a16707c00b9191961c39e2fcf46e925ae5e8e2734",
     "ryan-specter/koensayr-auto": "e9faffbbb4e5b413155774ce85a48bbe9176996c7368a560ccc9e3edea3325fb",
     "schulzcode/y2linux": "c9d7199ec97d6206572a67462d75c27ab7f6de46b3af204031f3afec1b2bee14",
     "schulzcode/y2player": "13b1270b44206f4b87ef6218f7057d2e67c166714cbd75599dbf7294f14b0321",
@@ -35,7 +35,7 @@
     "jarvissax/rondo": "379169e05c3ddcc48d6292eb9c0d32f72ef8553b4978c2b93c0a7d0dc3c56bf1",
     "leska1337/better-y": "4c22cc04713bf37efe7848094baa2c8c9f65c60b6534ef8006a2ebdd496505ee",
     "noahdomingues/lithium": "cb6b60dacec1b378a0fbf8cd1cedc6b4bf3652ec10505f24ea38d78944727eda",
-    "norocoral/nugget-y1": "ef82f2e60eb44caaeb2fe99690dc5e1641352480f0c525d1c00b13e2dfc3dce8",
+    "norocoral/nugget-y1": "9de3dab7b46afd32e52c8fc67ef9ff499054410aef10be0ca7a8d23ef9b69453",
     "rockbox-y1/rockbox": "9785d7f130dc7b99a0f24420685cb77c1e4edb79928fe2993c38738dd1adf7bf",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
     "schulzcode/y2linux": "40f3a0cd0af9e22449596cf9bc634d0963f76d1f96818d8f7141e18b71d6a20c",
