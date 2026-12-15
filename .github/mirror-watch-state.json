@@ -29,14 +29,14 @@
     "y1-community/updater-ce-neo": "cbfa8c3d37c013475cf11c8cb8b013088dba330aaf2c53b290431544333a5eba"
   },
   "sources": {
-    "classyplayer/classy": "ef9134ed30ac9059dbb2590e2f0e04b22e2a29a971df1010593cbdefea7cd28e",
+    "classyplayer/classy": "ef586a5d67f59ebcb2051dc6d2595e723d7e5ee1fee1aeea0d209b5a1b3e1136",
     "fabianzettl/inniclassic": "18003f3124f6f39bd2ae050d885c7361abf61ea0ef2a30edf6334927cb08f1f5",
     "ismileblue/y1_launcher": "588b6bd35071ea3b3633be53385b8370da1f1a6c000adfa5431b7e8ad44436f7",
     "jarvissax/rondo": "379169e05c3ddcc48d6292eb9c0d32f72ef8553b4978c2b93c0a7d0dc3c56bf1",
     "leska1337/better-y": "4c22cc04713bf37efe7848094baa2c8c9f65c60b6534ef8006a2ebdd496505ee",
     "noahdomingues/lithium": "cb6b60dacec1b378a0fbf8cd1cedc6b4bf3652ec10505f24ea38d78944727eda",
-    "norocoral/nugget-y1": "01c2a26ef4d06b201f8b5ceeb9b937f7ac97a9814286e76bfb15c4216c216d11",
-    "rockbox-y1/rockbox": "513a37ea1fe6b23a2451006ebc8da25f865c9512141f2323a09de9e145e128ac",
+    "norocoral/nugget-y1": "32a5ab1b14b64946dbaae65a82ed998e34541545c4c4679d2d9d5b61849efa20",
+    "rockbox-y1/rockbox": "90e00a0d07ddc884105ecf918dd9647666c02ccc0d1f39e3e32eb10e3ff2c150",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
     "schulzcode/y2linux": "67ce1aa553d0f879f2e5fcde65972812c38c99567ff15c7b014e445dde767758",
     "schulzcode/y2player": "4dd8d2c5e7e7ffcd1132ec4cd5bb2a2b2e54fc9eb7a57c219c73a811d96ead97",
