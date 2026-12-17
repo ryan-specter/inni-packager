@@ -1,5 +1,5 @@
 {
-  "manifest": "010e494078d17476d5cec205acc1ef547e6b87cf530134912809a78656ca21e1",
+  "manifest": "e49a987c5efb13a888858dbe7a804e3ac2ff0ce5b5308e0aa4c1f717ac70f32d",
   "products": {
     "classyplayer/classy": "ad5a605747f5a3dd05a2a52262da0288e28be7f5c7062638a5500a52e43d1b0c",
     "fabianzettl/inniclassic": "616913dd81991696ec3f62580140bba034b5c21e1a3da25181a650b800d652d7",
@@ -10,6 +10,7 @@
     "norocoral/nugget-y1": "174a3a60acde5a6a101cb001767549eff219689ca80d5a1a39af7a7c10b31835",
     "rockbox-y1/rockbox": "a032a2a1e4844b85d577543a16707c00b9191961c39e2fcf46e925ae5e8e2734",
     "ryan-specter/koensayr-auto": "e9faffbbb4e5b413155774ce85a48bbe9176996c7368a560ccc9e3edea3325fb",
+    "ryan-specter/y2linux-vpod": "bdb69602ef6067bee9f66ed94fa5eda58a0d21d86b9fa4b86dd5712b86490ef6",
     "schulzcode/y2linux": "c9d7199ec97d6206572a67462d75c27ab7f6de46b3af204031f3afec1b2bee14",
     "schulzcode/y2player": "13b1270b44206f4b87ef6218f7057d2e67c166714cbd75599dbf7294f14b0321",
     "spycemagic/y2-rockbox": "9352f8ec565c2c208157e494bcf6aeec760ee326c8e9e0279f27cc6c213b5d43",
@@ -38,6 +39,7 @@
     "norocoral/nugget-y1": "0d78080fec61675e875123e6e3ded4f2d82078ba43464f2cf5819d150cbc2e1b",
     "rockbox-y1/rockbox": "90e00a0d07ddc884105ecf918dd9647666c02ccc0d1f39e3e32eb10e3ff2c150",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
+    "ryan-specter/y2linux-vpod": "14be197e3c100d1fdabeaeddc46b6e45c95628808c6d11ff04a456ef9ad4c6fe",
     "schulzcode/y2linux": "91e586cbc33b2f9e395092d84f8ea93ecfb7bbf0e70472f44e0e8c1edb33bd75",
     "schulzcode/y2player": "4dd8d2c5e7e7ffcd1132ec4cd5bb2a2b2e54fc9eb7a57c219c73a811d96ead97",
     "spycemagic/y2-rockbox": "df59883b877adc749809052f37a24cfd0a0434f8a3c679884d32d8ba87aa7a49",
