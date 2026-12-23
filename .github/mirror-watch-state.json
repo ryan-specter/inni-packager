@@ -1,5 +1,5 @@
 {
-  "manifest": "e49a987c5efb13a888858dbe7a804e3ac2ff0ce5b5308e0aa4c1f717ac70f32d",
+  "manifest": "c4d03911db6513d95e7adabd9eebffb40795cfd98bff1b4258efc9c4afdee9f6",
   "products": {
     "classyplayer/classy": "ad5a605747f5a3dd05a2a52262da0288e28be7f5c7062638a5500a52e43d1b0c",
     "fabianzettl/inniclassic": "616913dd81991696ec3f62580140bba034b5c21e1a3da25181a650b800d652d7",
@@ -7,7 +7,7 @@
     "jarvissax/rondo": "d118a5db72cd1a2613293f9c3c91bc5fb649f9782cffa29bce3ad3e241f34e50",
     "leska1337/better-y": "53ebb4ccb136ae57bc806ad7cd45df45d253f6505a6652d8be23746ea30f1584",
     "noahdomingues/lithium": "fc7bcf06d66d8741f4ba6345ce1b98f52324c1d52e85458899ba99797757387d",
-    "norocoral/nugget-y1": "174a3a60acde5a6a101cb001767549eff219689ca80d5a1a39af7a7c10b31835",
+    "nugget-audio/nugget-y1": "59fedac5c51af8e11d4fba2937dc982ff1e064f5770d556157913318c5a95c40",
     "rockbox-y1/rockbox": "a032a2a1e4844b85d577543a16707c00b9191961c39e2fcf46e925ae5e8e2734",
     "ryan-specter/koensayr-auto": "e9faffbbb4e5b413155774ce85a48bbe9176996c7368a560ccc9e3edea3325fb",
     "ryan-specter/y2linux-vpod": "bdb69602ef6067bee9f66ed94fa5eda58a0d21d86b9fa4b86dd5712b86490ef6",
@@ -36,10 +36,10 @@
     "jarvissax/rondo": "379169e05c3ddcc48d6292eb9c0d32f72ef8553b4978c2b93c0a7d0dc3c56bf1",
     "leska1337/better-y": "4c22cc04713bf37efe7848094baa2c8c9f65c60b6534ef8006a2ebdd496505ee",
     "noahdomingues/lithium": "cb6b60dacec1b378a0fbf8cd1cedc6b4bf3652ec10505f24ea38d78944727eda",
-    "norocoral/nugget-y1": "958c1453bc85aa56d385a45861530b8ce4cc1871dfd9704a4025ec51be7f9851",
+    "nugget-audio/nugget-y1": "958c1453bc85aa56d385a45861530b8ce4cc1871dfd9704a4025ec51be7f9851",
     "rockbox-y1/rockbox": "90e00a0d07ddc884105ecf918dd9647666c02ccc0d1f39e3e32eb10e3ff2c150",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
-    "ryan-specter/y2linux-vpod": "bf5227a68bc716c6169c8ec55ce40353fabb870e36579518950a81938de12e2d",
+    "ryan-specter/y2linux-vpod": "da1001e15bc0d5bac033a0ff03428bfbf7e3feb01e4fcc19bb9027c9cf1c3e92",
     "schulzcode/y2linux": "072c776175baffc68455a965380b50f06dd689d29c43e14d0e0c94956f3f1413",
     "schulzcode/y2player": "4dd8d2c5e7e7ffcd1132ec4cd5bb2a2b2e54fc9eb7a57c219c73a811d96ead97",
     "spycemagic/y2-rockbox": "df59883b877adc749809052f37a24cfd0a0434f8a3c679884d32d8ba87aa7a49",
