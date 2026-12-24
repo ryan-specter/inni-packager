@@ -1,11 +1,12 @@
 {
-  "manifest": "c4d03911db6513d95e7adabd9eebffb40795cfd98bff1b4258efc9c4afdee9f6",
+  "manifest": "ae359d52b96035eee064658c8a70c44f7ad1c8b26bc8730bb519772102934234",
   "products": {
+    "bretteroo/sonorapocket": "322a876d7d29e0c882cb20d62597e88e8be78abc22780200fdfcdcc8179fc681",
     "classyplayer/classy": "ad5a605747f5a3dd05a2a52262da0288e28be7f5c7062638a5500a52e43d1b0c",
     "fabianzettl/inniclassic": "616913dd81991696ec3f62580140bba034b5c21e1a3da25181a650b800d652d7",
     "ismileblue/y1_launcher": "cfc71f6c84db1f75ae5788847e7ed0ac235e97bc9c6dba18b4eb9132b3005102",
     "jarvissax/rondo": "d118a5db72cd1a2613293f9c3c91bc5fb649f9782cffa29bce3ad3e241f34e50",
-    "leska1337/better-y": "53ebb4ccb136ae57bc806ad7cd45df45d253f6505a6652d8be23746ea30f1584",
+    "leska1337/better-y": "19afe5589d6657fa10cc343d8a31e78ff20c36edf81eb4defba110595daf1775",
     "noahdomingues/lithium": "fc7bcf06d66d8741f4ba6345ce1b98f52324c1d52e85458899ba99797757387d",
     "nugget-audio/nugget-y1": "59fedac5c51af8e11d4fba2937dc982ff1e064f5770d556157913318c5a95c40",
     "rockbox-y1/rockbox": "a032a2a1e4844b85d577543a16707c00b9191961c39e2fcf46e925ae5e8e2734",
@@ -30,6 +31,7 @@
     "y1-community/updater-ce-neo": "cbfa8c3d37c013475cf11c8cb8b013088dba330aaf2c53b290431544333a5eba"
   },
   "sources": {
+    "bretteroo/sonorapocket": "1e258c75f5df82936cf66ad390a68e6a1d6e5c8245ed878190d6faa3d615732e",
     "classyplayer/classy": "fcdd90a297b8e00ba5f0b60551b9e3451b77930670d01d83cd6727428b724f1b",
     "fabianzettl/inniclassic": "18003f3124f6f39bd2ae050d885c7361abf61ea0ef2a30edf6334927cb08f1f5",
     "ismileblue/y1_launcher": "588b6bd35071ea3b3633be53385b8370da1f1a6c000adfa5431b7e8ad44436f7",
