@@ -1,5 +1,5 @@
 {
-  "manifest": "c4b28bf7d352f8798c2fb79c72131afaadfa9348f3744bbc8211d2a82ef5b734",
+  "manifest": "e66e5e318eb3010e7a2506dfc030f10c813de0f82a0b0c3b503f1e9f9892199b",
   "products": {
     "bretteroo/sonorapocket": "322a876d7d29e0c882cb20d62597e88e8be78abc22780200fdfcdcc8179fc681",
     "classyplayer/classy": "ad5a605747f5a3dd05a2a52262da0288e28be7f5c7062638a5500a52e43d1b0c",
@@ -9,7 +9,6 @@
     "leska1337/better-y": "19afe5589d6657fa10cc343d8a31e78ff20c36edf81eb4defba110595daf1775",
     "noahdomingues/lithium": "fc7bcf06d66d8741f4ba6345ce1b98f52324c1d52e85458899ba99797757387d",
     "nugget-audio/nugget-y1": "59fedac5c51af8e11d4fba2937dc982ff1e064f5770d556157913318c5a95c40",
-    "rockbox-y1/rockbox": "a032a2a1e4844b85d577543a16707c00b9191961c39e2fcf46e925ae5e8e2734",
     "ryan-specter/koensayr-auto": "e9faffbbb4e5b413155774ce85a48bbe9176996c7368a560ccc9e3edea3325fb",
     "schulzcode/y2linux": "c9d7199ec97d6206572a67462d75c27ab7f6de46b3af204031f3afec1b2bee14",
     "schulzcode/y2player": "13b1270b44206f4b87ef6218f7057d2e67c166714cbd75599dbf7294f14b0321",
@@ -38,9 +37,8 @@
     "leska1337/better-y": "4c22cc04713bf37efe7848094baa2c8c9f65c60b6534ef8006a2ebdd496505ee",
     "noahdomingues/lithium": "cb6b60dacec1b378a0fbf8cd1cedc6b4bf3652ec10505f24ea38d78944727eda",
     "nugget-audio/nugget-y1": "958c1453bc85aa56d385a45861530b8ce4cc1871dfd9704a4025ec51be7f9851",
-    "rockbox-y1/rockbox": "90e00a0d07ddc884105ecf918dd9647666c02ccc0d1f39e3e32eb10e3ff2c150",
     "ryan-specter/koensayr-auto": "7ae03122ff963950d9c40014b42ff894c3fceccd565e856b324ef69ff8d9e236",
-    "schulzcode/y2linux": "46663d93f74c36edca58ce3be2b0c8e8022e4395ec0f74fd7744f4ddc95a3283",
+    "schulzcode/y2linux": "9cc92a1eb72a429cbafcf2cd3e0a70bc1ca9958ebde487ad838edea56f243582",
     "schulzcode/y2player": "4dd8d2c5e7e7ffcd1132ec4cd5bb2a2b2e54fc9eb7a57c219c73a811d96ead97",
     "spycemagic/y2-rockbox": "afaf2fdca7ccfe726044ef5c149434678d32ce0760d2eec9bd8876d1efa7371f",
     "thesolarproject/solar": "6d56c76391ebea933c6858a7deeb0f15addaf897fbc36b8cd9b25612e6b0d6d1",
